@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keane / Morton Christmas Party 2026</title>
+<style>
+:root{--green:#123d32;--deep:#09271f;--gold:#e8c879;--cream:#fff8e9;--red:#a83d35;--ink:#20352e}
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at top,#245a47,#09271f 70%);color:var(--cream);min-height:100vh}
+header{text-align:center;padding:30px 16px 18px;border-bottom:1px solid #e8c87955}
+.kicker{letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font:12px Arial,sans-serif}
+h1{font-size:clamp(30px,6vw,56px);line-height:1.05;margin:12px 0;color:#fff5df;text-shadow:0 3px 12px #0006}
+.subtitle{color:#ead9b7;font:14px Arial,sans-serif;letter-spacing:.08em}
+main{max-width:950px;margin:26px auto;padding:0 16px 50px}
+.panel{background:linear-gradient(145deg,#fff9eb,#f3e7cf);color:var(--ink);border:2px solid var(--gold);border-radius:22px;padding:clamp(20px,4vw,38px);box-shadow:0 18px 50px #0005}
+.home{text-align:center}.home h2{font-size:30px;margin:0 0 10px}.home p{font:15px/1.6 Arial,sans-serif;color:#52635b}
+.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px}
+button{border:0;border-radius:999px;padding:14px 22px;font: bold 14px Arial,sans-serif;cursor:pointer;transition:.15s}
+button:hover{transform:translateY(-2px);filter:brightness(1.06)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.primary{background:var(--green);color:white}.secondary{background:#ead6a5;color:#3c321e}.danger{background:var(--red);color:white}
+.hidden{display:none!important}.section-title{text-align:center;margin:0 0 8px;font-size:30px}.hint{text-align:center;font:14px/1.5 Arial,sans-serif;color:#617067;margin:0 0 24px}
+label{display:block;font:bold 13px Arial,sans-serif;margin:14px 0 7px;color:#344c40}
+input,select{width:100%;padding:14px;border:1px solid #cbbd9e;border-radius:10px;background:white;font:16px Arial,sans-serif;color:#20352e}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form-grid .full{grid-column:1/-1}
+.notice{padding:12px 14px;border-radius:10px;background:#e9f0e7;font:13px/1.5 Arial,sans-serif;margin-top:16px}
+.roster{margin-top:22px;border-top:1px solid #d8cba9;padding-top:15px}.roster h3{margin:0 0 10px}.person{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #e2d7bf;font:14px Arial,sans-serif}
+.spinner-wrap{text-align:center}.wheel-frame{position:relative;width:min(82vw,520px);aspect-ratio:1;margin:24px auto 18px}.wheel{position:absolute;inset:0;border-radius:50%;border:10px solid #e8d5a7;background:#eee8d9;box-shadow:0 0 0 6px #fff8e9,0 15px 30px #0004;overflow:hidden;transition:transform 4.2s cubic-bezier(.12,.72,.12,1)}.wheel:after{content:"🎄";position:absolute;z-index:3;left:50%;top:50%;transform:translate(-50%,-50%);font-size:clamp(28px,6vw,54px);background:#fff8e9;border:5px solid #d7bd7b;width:22%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;box-shadow:0 3px 10px #0003}.wheel-slot{position:absolute;left:50%;top:50%;width:1px;height:1px;z-index:2}.slot-label{position:absolute;left:0;top:0;transform:translate(-50%,-50%);width:clamp(58px,13vw,100px);padding:5px 3px;border-radius:8px;text-align:center;font:700 clamp(8px,1.7vw,12px)/1.15 Arial,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-shadow:0 1px 2px #0003;box-shadow:0 2px 5px #0003;border:1px solid #ffffffaa}.wheel-pointer{position:absolute;z-index:5;top:-17px;left:50%;transform:translateX(-50%);font-size:34px;color:#a83d35;text-shadow:0 2px 2px #0004}.spinner-key{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:10px auto}.key-chip{font:11px Arial,sans-serif;border-radius:99px;padding:5px 10px;border:1px solid #cdbf9f;color:#30483b;background:#fffaf0}
+.pointer{font-size:30px;color:var(--red);margin-bottom:-24px;position:relative;z-index:2}
+.current{font:16px Arial,sans-serif;color:#52635b;margin:10px}
+.banner{background:#a83d35;color:white;padding:18px;border-radius:12px;font:bold clamp(18px,4vw,26px) Arial,sans-serif;margin:20px 0;box-shadow:0 6px 16px #0002}
+.banner.win{background:#176344;color:#fff7db}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;font:12px Arial,sans-serif;color:#6a756c}
+.small{font:12px/1.5 Arial,sans-serif;color:#68776d}
+footer{text-align:center;color:#d6c69f;font:12px Arial,sans-serif;padding:10px 16px 30px}
+@media(max-width:620px){.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.panel{padding:20px}.topline{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body>
+<header><div class="kicker">A family Christmas celebration</div><h1>Keane / Morton<br>Christmas Party 2026</h1><div class="subtitle">FAMILY • FUN • FESTIVE SURPRISES</div></header>
+<main>
+<section id="signin" class="panel">
+<div class="topline"><span>🎁 FAMILY SIGN-IN</span><span id="idleNote">Sign-in resets after 10 seconds of inactivity</span></div>
+<h2 class="section-title">Join the Christmas draw</h2><p class="hint">Choose your name and your favourite raffle number.</p>
+<form id="signForm"><div class="form-grid">
+<div class="full"><label for="familyName">Your name</label><select id="familyName" required><option value="">Select your name…</option></select></div>
+<div class="full"><label for="raffle">Favourite raffle number</label><select id="raffle" required><option value="">Choose a number…</option></select></div>
+</div><div class="actions"><button class="primary" type="submit">Confirm my sign-in</button><button class="secondary" type="button" onclick="askPassword()">Organiser: open spinner 🔒</button></div></form>
+<div id="signMessage" class="notice hidden"></div>
+<div class="roster"><h3>Signed in so far</h3><div id="signedList" class="small">No one has signed in yet.</div></div>
+</section>
+
+<section id="spinner" class="panel hidden">
+<div class="topline"><span>✨ ORGANISER'S CHANCE SPINNER</span><button class="secondary" onclick="show('signin')">Back to sign-in sheet</button></div>
+<h2 class="section-title">The Christmas Chance Spinner</h2><p class="hint">Everyone who signs in is added automatically.</p>
+<div class="spinner-wrap"><div class="wheel-frame"><div class="wheel-pointer">▼</div><div id="wheel" class="wheel"></div></div><div class="spinner-key"><span class="key-chip">Champagne beige</span><span class="key-chip">Forest green</span><span class="key-chip">Christmas red</span><span class="key-chip">Snow white</span></div><div id="current" class="current">Ready for the Christmas draw!</div></div>
+<div id="banner" class="banner hidden" aria-live="polite"></div>
+<div class="actions"><button id="spinBtn" class="primary" onclick="spin()">SPIN THE WHEEL</button><button class="secondary" onclick="resetDraw()">Reset draw</button></div>
+<div class="roster"><h3>People still in the draw</h3><div id="remainingList" class="small">No participants yet.</div></div>
+<p class="small">The draw selects each signed-in person once. Prizes: third-last drawn — 15 tokens; second-last — 30 tokens; final person — grand prize.</p>
+</section>
+</main>
+<footer>Made for a little extra Christmas magic ✨</footer>
+<script>
+// EDIT THESE SETTINGS BEFORE THE PARTY:
+const ORGANISER_PASSWORD = "CHANGE-ME";
+const FAMILY_NAMES = ["Family member 1","Family member 2","Family member 3","Family member 4","Family member 5","Family member 6","Family member 7","Family member 8","Family member 9","Family member 10","Family member 11","Family member 12"];
+const RAFFLE_NUMBERS = Array.from({length:50},(_,i)=>String(i+1));
+// This single-file version saves sign-ins and draw progress in this browser only.
+let participants = JSON.parse(localStorage.getItem("km2026_people")||"[]");
+let remaining = JSON.parse(localStorage.getItem("km2026_remaining")||"null");
+let drawn = JSON.parse(localStorage.getItem("km2026_drawn")||"[]");
+let idleTimer, spinning=false, rotation=0;
+const $=id=>document.getElementById(id);
+const wheelColours=[
+  {bg:'#e9d9b7',fg:'#493b2b'}, {bg:'#174b38',fg:'#fff8e9'},
+  {bg:'#a93632',fg:'#fff8f0'}, {bg:'#fffdf6',fg:'#34483d'},
+  {bg:'#c6d7bd',fg:'#203d2c'}, {bg:'#7f2028',fg:'#fff8e9'},
+  {bg:'#f2e7d1',fg:'#6a4a31'}, {bg:'#286448',fg:'#fffdf5'}
+];
+function persist(){localStorage.setItem("km2026_people",JSON.stringify(participants));localStorage.setItem("km2026_remaining",JSON.stringify(remaining));localStorage.setItem("km2026_drawn",JSON.stringify(drawn));}
+function show(id){document.querySelectorAll('main section').forEach(s=>s.classList.add('hidden'));$(id).classList.remove('hidden');if(id==='signin'){refresh();resetSignInIdle()}else clearTimeout(idleTimer);if(id==='spinner')refresh();}
+function askPassword(){const p=prompt('Enter the organiser password to open the chance spinner:');if(p===ORGANISER_PASSWORD)show('spinner');else if(p!==null)alert("That password wasn't correct.");}
+function resetSignInIdle(){clearTimeout(idleTimer);idleTimer=setTimeout(()=>{$('signForm').reset();$('signMessage').classList.add('hidden');},10000);}
+['pointerdown','keydown','touchstart','input','change'].forEach(e=>document.addEventListener(e,()=>{if(!$('signin').classList.contains('hidden'))resetSignInIdle();},{passive:true}));
+FAMILY_NAMES.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;$('familyName').appendChild(o);});
+RAFFLE_NUMBERS.forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;$('raffle').appendChild(o);});
+$('signForm').addEventListener('submit',e=>{e.preventDefault();const name=$('familyName').value,number=$('raffle').value;if(participants.some(p=>p.name===name)){alert('That name has already signed in.');return;}if(participants.some(p=>p.number===number)){alert('That raffle number has already been chosen. Please choose another.');return;}participants.push({name,number});if(remaining===null)remaining=participants.map((_,i)=>i);else if(remaining.length>0)remaining.push(participants.length-1);else remaining.push(participants.length-1);persist();$('signMessage').textContent=`Thanks, ${name}! You're in the draw with raffle number ${number}.`;$('signMessage').classList.remove('hidden');$('signForm').reset();refresh();resetSignInIdle();});
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function refresh(){const signed=$('signedList');signed.innerHTML=participants.length?participants.map(p=>`<div class="person"><span>${esc(p.name)}</span><b>Raffle #${esc(p.number)}</b></div>`).join(''):'No one has signed in yet.';if(!$('spinner').classList.contains('hidden')){renderWheel();$('remainingList').innerHTML=(remaining||[]).length?(remaining||[]).map(i=>`<div class="person"><span>${esc(participants[i].name)}</span><b>Raffle #${esc(participants[i].number)}</b></div>`).join(''):'No one remaining.';$('spinBtn').disabled=!(remaining&&remaining.length)&&!spinning;}}
+function renderWheel(){const wheel=$('wheel'),list=(remaining||[]).map(i=>participants[i]).filter(Boolean);wheel.innerHTML='';if(!list.length){wheel.style.background='conic-gradient(#e9d9b7,#174b38,#a93632,#fffdf6)';return;}const count=list.length;const step=360/count;const stops=list.map((_,i)=>`${wheelColours[i%wheelColours.length].bg} ${i*step}deg ${(i+1)*step}deg`).join(',');wheel.style.background=`conic-gradient(${stops})`;list.forEach((person,i)=>{const angle=i*step+step/2;const slot=document.createElement('div');slot.className='wheel-slot';const radius=Math.round(wheel.clientWidth*0.34);slot.style.transform=`rotate(${angle}deg) translateY(-${radius}px)`;const label=document.createElement('div');label.className='slot-label';label.style.transform=`translate(-50%,-50%) rotate(${-angle}deg)`;label.style.background=wheelColours[i%wheelColours.length].bg;label.style.color=wheelColours[i%wheelColours.length].fg;label.textContent=`${person.name} · #${person.number}`;label.title=`${person.name} — raffle number ${person.number}`;slot.appendChild(label);wheel.appendChild(slot);});}
+function spin(){if(spinning||!remaining||remaining.length===0)return;spinning=true;$('spinBtn').disabled=true;$('banner').classList.add('hidden');const index=Math.floor(Math.random()*remaining.length),participantIndex=remaining[index],person=participants[participantIndex];rotation+=1440+Math.floor(Math.random()*360);$('wheel').style.transform=`rotate(${rotation}deg)`;$('current').textContent='The wheel is spinning…';setTimeout(()=>{remaining.splice(index,1);drawn.push(participantIndex);persist();const left=remaining.length;let message,win=false;if(left===2){message=`Well done, ${esc(person.name)}! You just won 15 tokens for the Christmas shop!`;win=true;}else if(left===1){message=`Well done, ${esc(person.name)}! You have just received 30 tokens for the Christmas shop!`;win=true;}else if(left===0){message=`Well done ${esc(person.name)}! You have just won the grand prize of 50 tokens, the Christmas drawing from last year, and a special Christmas decoration!`;win=true;}else{message=`Sorry, ${esc(person.name)} — you have been eliminated.`;}$('banner').innerHTML=message;$('banner').classList.remove('hidden');$('banner').classList.toggle('win',win);$('current').textContent=`Selected: ${person.name} · Raffle number ${person.number}`;spinning=false;refresh();if(left===1){$('spinBtn').disabled=true;setTimeout(()=>{const winner=participants[remaining[0]];remaining=[];drawn.push(winner?participants.indexOf(winner):-1);persist();$('banner').innerHTML=`Well done ${esc(winner.name)}! You have just won the grand prize of 50 tokens, the Christmas drawing from last year, and a special Christmas decoration!`;$('banner').classList.add('win');$('current').textContent=`Grand prize winner: ${winner.name} · Raffle number ${winner.number}`;refresh();},4200);}else $('spinBtn').disabled=left===0;},4300);}
+function resetDraw(){if(!confirm('Reset the draw and put everyone back in? This keeps the sign-in list.'))return;remaining=participants.map((_,i)=>i);drawn=[];persist();rotation=0;$('wheel').style.transform='rotate(0deg)';$('banner').classList.add('hidden');$('current').textContent='The draw has been reset.';refresh();}
+if(remaining===null)remaining=participants.map((_,i)=>i);refresh();resetSignInIdle();
+</script></body></html>
